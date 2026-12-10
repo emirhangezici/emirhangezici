@@ -3,7 +3,7 @@
 Second-year **Computer Science & Cybersecurity** student at Royal Holloway, University of London.
 Looking for a **2027 security or software engineering placement** (12-month Year in Industry) in London.
 
-[LinkedIn](https://www.linkedin.com/in/emirhan-gezici) · London, UK · English, Turkish, Azerbaijani
+[LinkedIn](https://www.linkedin.com/in/emirhan-gezici) · London, UK · English, Turkish
 
 ---
 
